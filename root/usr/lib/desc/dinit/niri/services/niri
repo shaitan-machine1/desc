@@ -1,0 +1,9 @@
+type = process
+working-dir = $HOME
+command = /usr/lib/desc/dinit/niri/launch-niri
+ready-notification = pipevar:NOTIFY_FD
+logfile = $SESSION_RUNTIME_DIR/niri.log
+depends-on = dbus
+restart = false
+start-timeout = 30
+stop-timeout = 10

@@ -1,0 +1,7 @@
+type = process
+working-dir = $HOME
+command = /usr/bin/without-seat -- /usr/lib/desc/dinit/launch-bus
+ready-notification = pipevar:NOTIFY_FD
+restart = false
+start-timeout = 10
+stop-timeout = 5
